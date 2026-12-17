@@ -22,86 +22,86 @@
 <br />
 
 <p align="center">
-  <a href="#-features">Features</a> •
-  <a href="#-tech-stack">Tech Stack</a> •
-  <a href="#-quick-start">Quick Start</a> •
+  <a href="#features">Features</a> •
+  <a href="#tech-stack">Tech Stack</a> •
+  <a href="#quick-start">Quick Start</a> •
   <a href="#ai--apis">API</a> •
-  <a href="#-contributing">Contribute</a>
+  <a href="#contributing">Contribute</a>
 </p>
 
 <br />
 
 ---
 
-## ✦ Overview
+## Overview
 
 **Agent Coder Pro** is a state-of-the-art AI development environment that converts plain English prompts into clean, executable code. Powered by advanced LLMs (Gemini 3.5 Flash Lite + 2.5 Flash), it supports **Python, JavaScript, C++, and C** — all wrapped in an immersive cosmic-themed UI.
 
 ```
-💬 "Create a calculator in Python"   →   🧠 AI Processing   →   ⚡ Executable Code
+"Create a calculator in Python"   →   AI Processing   →   Executable Code
 ```
 
 ---
 
-## ✦ Features
+## Features
 
 <div align="center">
 
-|     | Feature              | What It Does                                                         |
-| --- | -------------------- | -------------------------------------------------------------------- |
-| 💬  | **Text to Code**     | Describe what you want in plain English — get working code instantly |
-| 🔧  | **Fix & Debug**      | AI identifies errors, fixes syntax, and optimizes                    |
-| ▶️  | **Live Execution**   | Run Python, JS, C++, and C directly in a secure browser sandbox      |
-| 📖  | **Code Explanation** | Get step-by-step natural language breakdowns of genarated code       |
-| ⚡  | **Streaming Output** | Watch AI responses appear character-by-character in real time        |
-| 💾  | **Save & Manage**    | Persist generated code to your profile for later access              |
-| 🔐  | **Auth System**      | JWT-based login/signup with OTP password recovery via email          |
-| 🌌  | **Cosmic UI**        | Galaxy animations, glassmorphism, splash cursor, ASCII text effects  |
+| Feature              | What It Does                                                         |
+| -------------------- | -------------------------------------------------------------------- |
+| **Text to Code**     | Describe what you want in plain English — get working code instantly |
+| **Fix & Debug**      | AI identifies errors, fixes syntax, and optimizes                    |
+| **Live Execution**   | Run Python, JS, C++, and C directly in a secure browser sandbox      |
+| **Code Explanation** | Get step-by-step natural language breakdowns of generated code       |
+| **Streaming Output** | Watch AI responses appear character-by-character in real time        |
+| **Save & Manage**    | Persist generated code to your profile for later access              |
+| **Auth System**      | JWT-based login/signup with OTP password recovery via email          |
+| **Cosmic UI**        | Galaxy animations, glassmorphism, splash cursor, ASCII text effects  |
 
 </div>
 
 ---
 
-## ✦ Tech Stack
+## Tech Stack
 
 <div align="center">
 
 ### Frontend
 
-|     | Technology          | Purpose                  |
-| --- | ------------------- | ------------------------ |
-| ⚛️  | **React 19**        | UI library               |
-| ⚡  | **Vite**            | Build tool & dev server  |
-| 🎨  | **Tailwind CSS 3**  | Utility-first styling    |
-| 🌀  | **Framer Motion**   | Animations & transitions |
-| 🧭  | **React Router v7** | Client-side routing      |
-| 🎭  | **Lucide React**    | Icon library             |
-| 🎬  | **GSAP**            | Advanced animations      |
-| 🎲  | **Three.js**        | 3D rendering             |
+| Badge                                                                                                                                     | Technology          | Purpose                    |
+| ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------- | -------------------------- |
+| <img src="https://img.shields.io/badge/React-19.2-61DAFB?style=flat-square&logo=react&logoColor=white" alt="React" />                     | **React 19**        | UI library                 |
+| <img src="https://img.shields.io/badge/Vite-7.2-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />                         | **Vite**            | Build tool and dev server  |
+| <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />  | **Tailwind CSS 3**  | Utility-first styling      |
+| <img src="https://img.shields.io/badge/Framer_Motion-12.23-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />   | **Framer Motion**   | Animations and transitions |
+| <img src="https://img.shields.io/badge/React_Router-7.11-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" /> | **React Router v7** | Client-side routing        |
+| <img src="https://img.shields.io/badge/Lucide-0.562-F56565?style=flat-square&logo=lucide&logoColor=white" alt="Lucide React" />           | **Lucide React**    | Icon library               |
+| <img src="https://img.shields.io/badge/GSAP-3.14-88CE02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />                   | **GSAP**            | Advanced animations        |
+| <img src="https://img.shields.io/badge/Three.js-0.182-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />         | **Three.js**        | 3D rendering               |
 
 ### Backend & Database
 
-|     | Technology             | Purpose              |
-| --- | ---------------------- | -------------------- |
-| 🟢  | **Node.js + Express**  | Server framework     |
-| 🍃  | **MongoDB + Mongoose** | Database & ODM       |
-| 🔑  | **JWT + bcrypt**       | Authentication       |
-| 📧  | **Nodemailer**         | Email (OTP, welcome) |
-| 🛡️  | **Helmet**             | Security headers     |
-| ⏱️  | **express-rate-limit** | Rate limiting        |
+| Badge                                                                                                                                              | Technology             | Purpose          |
+| -------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- | ---------------- |
+| <img src="https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js and Express" />       | **Node.js + Express**  | Server framework |
+| <img src="https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB and Mongoose" />       | **MongoDB + Mongoose** | Database and ODM |
+| <img src="https://img.shields.io/badge/JWT-bcrypt-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT and bcrypt" />             | **JWT + bcrypt**       | Authentication   |
+| <img src="https://img.shields.io/badge/Nodemailer-7.0-22B573?style=flat-square&logo=minutemailer&logoColor=white" alt="Nodemailer" />              | **Nodemailer**         | Email delivery   |
+| <img src="https://img.shields.io/badge/Helmet-8.1-000000?style=flat-square&logo=helmet&logoColor=white" alt="Helmet" />                            | **Helmet**             | Security headers |
+| <img src="https://img.shields.io/badge/express--rate--limit-8.2-000000?style=flat-square&logo=express&logoColor=white" alt="express-rate-limit" /> | **express-rate-limit** | Rate limiting    |
 
 ### AI & APIs
 
-|     | Service                          | Usage                        |
-| --- | -------------------------------- | ---------------------------- |
-| 🌟  | **Google Gemini 3.5 Flash Lite** | Code generation              |
-| ✨  | **Google Gemini 3.1 Flash Lite** | Code explanation & debugging |
+| Badge                                                                                                                                                                 | Service                          | Usage                          |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- | ------------------------------ |
+| <img src="https://img.shields.io/badge/Google_Gemini-3.5_Flash_Lite-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini 3.5 Flash Lite" /> | **Google Gemini 3.5 Flash Lite** | Code generation                |
+| <img src="https://img.shields.io/badge/Google_Gemini-3.1_Flash_Lite-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini 3.1 Flash Lite" /> | **Google Gemini 3.1 Flash Lite** | Code explanation and debugging |
 
 </div>
 
 ---
 
-## ✦ Screenshots
+## Screenshots
 
 <div align="center">
   <p align="left">
@@ -140,7 +140,7 @@
 
 ---
 
-## ✦ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────┐
@@ -172,7 +172,7 @@
 
 ---
 
-## ✦ Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -231,7 +231,7 @@ npm run build          # Output: client/dist/
 
 ---
 
-## ✦ Folder Structure
+## Folder Structure
 
 ```
 agent-coder-pro/
@@ -283,9 +283,9 @@ agent-coder-pro/
 
 ---
 
-## ✦ API Endpoints
+## API Endpoints
 
-### 🔐 Authentication
+### Authentication
 
 ```http
 POST  /api/auth/signup           # Register
@@ -297,7 +297,7 @@ POST  /api/auth/verify-otp       # Verify OTP
 POST  /api/auth/reset-password   # Reset password
 ```
 
-### 🤖 AI Code Generation
+### AI Code Generation
 
 ```http
 POST  /api/generate/codegeneration   # Generate code from prompt
@@ -305,13 +305,13 @@ POST  /api/generate/explain          # Explain code
 POST  /api/generate/debug            # Debug & analyze
 ```
 
-### ⚡ Code Execution
+### Code Execution
 
 ```http
 POST  /api/code/run                  # Run code (Python/JS/C++/C)
 ```
 
-### 💾 Saved Codes
+### Saved Codes
 
 ```http
 POST   /api/viewcode/save            # Save code [JWT]
@@ -322,21 +322,21 @@ DELETE /api/viewcode/:codeId         # Delete [JWT]
 
 ---
 
-## ✦ Usage Walkthrough
+## Usage Walkthrough
 
 ```
-1️⃣  Navigate to Code Generator
-2️⃣  Type a prompt (e.g. "Create a Fibonacci function in Python")
-3️⃣  Press Ctrl+Enter or click Generate     → Code streams in real time
-4️⃣  Click Explain Code                      → Step-by-step breakdown
-5️⃣  Click Debug Code                        → Static analysis report
-6️⃣  Click Run Code                          → Live execution output
-7️⃣  Click Save                              → Persist to your profile
+1. Navigate to Code Generator
+2. Type a prompt (e.g. "Create a Fibonacci function in Python")
+3. Press Ctrl+Enter or click Generate → Code streams in real time
+4. Click Explain Code → Step-by-step breakdown
+5. Click Debug Code → Static analysis report
+6. Click Run Code → Live execution output
+7. Click Save → Persist to your profile
 ```
 
 ---
 
-## ✦ Roadmap
+## Roadmap
 
 - [ ] Multi-model AI provider selection (OpenAI, Claude, HF)
 - [ ] Real-time collaborative editing
@@ -349,25 +349,13 @@ DELETE /api/viewcode/:codeId         # Delete [JWT]
 
 ---
 
-## ✦ Contributing
-
-1. **Fork** the repo
-2. Create a feature branch: `git checkout -b feat/amazing`
-3. Commit: `git commit -m "feat: add amazing feature"`
-4. Push: `git push origin feat/amazing`
-5. Open a **Pull Request**
-
-Please follow existing code conventions and lint rules.
-
----
-
-## ✦ License
+## License
 
 Distributed under the **MIT License**. See [LICENSE](./LICENSE) for details.
 
 ---
 
-## ✦ Author
+## Author
 
 **Agent Coder Pro**
 
@@ -377,7 +365,6 @@ Distributed under the **MIT License**. See [LICENSE](./LICENSE) for details.
 ---
 
 <p align="center">
-  <sub>Built with ❤️ using React, Express, MongoDB & AI</sub>
+  <sub>Built using React, Express, MongoDB and AI</sub>
   <br />
-  <sub>⭐ Star this repo if you find it useful!</sub>
 </p>
