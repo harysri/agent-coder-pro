@@ -1,19 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="100%" role="img" aria-labelledby="title">
   <title id="title">Agent Coder Pro</title>
-  <desc id="description">Agent Coder Pro, styled as a colorful terminal wordmark with a code icon.</desc>
-  <defs>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#c084fc"/>
-      <stop offset="1" stop-color="#38bdf8"/>
-    </linearGradient>
-  </defs>
-  <g transform="translate(28 40)" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M43 12 15 50l28 38M91 12l28 38-28 38" stroke-width="10"/>
-    <path d="m76 5-20 90" stroke="#f0abfc" stroke-width="7"/>
+
+  <style>
+    .heading {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 64px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+    .pro {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+  </style>
+
+  
+  <g class="heading" text-anchor="middle">
+    <text x="450" y="86" fill="#0f172a" opacity="0.22">AGENT CODER<tspan class="pro" dy="-28" dx="8">PRO</tspan></text>
+    <text x="450" y="89" fill="#0f172a" opacity="0.32">AGENT CODER<tspan class="pro" dy="-28" dx="8">PRO</tspan></text>
+    <text x="450" y="92" fill="#334155" opacity="0.5">AGENT CODER<tspan class="pro" dy="-28" dx="8">PRO</tspan></text>
+    <text x="450" y="95" fill="#475569" opacity="0.75">AGENT CODER<tspan class="pro" dy="-28" dx="8">PRO</tspan></text>
+
+    
+    <text x="450" y="98" fill="#64748b">AGENT CODER<tspan class="pro" fill="#d97706" dy="-28" dx="8">PRO</tspan></text>
   </g>
-  <text x="174" y="106" fill="#38bdf8" opacity=".45" font-family="Consolas, 'Courier New', monospace" font-size="68" font-weight="700" letter-spacing="2">&gt; AGENT CODER</text>
-  <text x="170" y="102" fill="url(#accent)" font-family="Consolas, 'Courier New', monospace" font-size="68" font-weight="700" letter-spacing="2">&gt; AGENT CODER</text>
-  <text x="716" y="59" fill="#38bdf8" opacity=".45" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" letter-spacing="1">PRO</text>
-  <text x="714" y="56" fill="url(#accent)" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" letter-spacing="1">PRO</text>
-  <path d="M174 128h15" stroke="#f0abfc" stroke-width="5"/>
 </svg>

@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="./assets/agent-coder-pro-banner.svg" alt="Agent Coder Pro" width="700" />
-</div>
+<p align="center" style="padding-left: 0px;">
+  <img src="./assets/agent-coder-pro-banner.svg" alt="Agent Coder Pro" width="1500"  />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-1.0-purple?style=for-the-badge&logo=github" alt="Version" />
